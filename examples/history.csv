@@ -1,0 +1,10 @@
+id,queue,text
+B-101,Billing,Refund a duplicate charge on my invoice
+B-102,Billing,Update billing address on our monthly invoice
+B-103,Billing,My card was billed twice for one subscription
+A-201,Account access,Password reset link expired before I could sign in
+A-202,Account access,Locked out after changing my account email address
+A-203,Account access,Recovery code needed to log in on a new phone
+D-301,Delivery,Package tracking shows delivered but parcel is missing
+D-302,Delivery,Change the shipping address before my order ships
+D-303,Delivery,When will my delayed shipment arrive

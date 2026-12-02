@@ -1,0 +1,43 @@
+* {box-sizing:border-box}
+:root {font:16px/1.55 "Inter","Segoe UI",sans-serif;color:#1b3030;background:#f3f5f1}
+body {margin:0}
+header {height:76px;background:#fff;border-bottom:1px solid #cdd5ce;display:flex;align-items:center;justify-content:space-between;padding:0 max(6vw,calc((100vw - 1080px)/2))}
+.brand {display:inline-flex;align-items:center;gap:10px;font-size:21px;font-weight:700;letter-spacing:-.7px}
+.mark {display:grid;place-items:center;width:33px;height:33px;border-radius:9px;background:#155948;color:white;font:bold 26px Georgia,serif}
+.brand small {font:600 11px "Segoe UI",sans-serif;letter-spacing:1px;color:#276857}
+.local,.samples span,.note,#dataset {font-size:14px;color:#516660}
+.local {color:#21664e}
+main {max-width:1128px;padding:54px 24px 48px;margin:auto}
+h1 {font:normal clamp(42px,6vw,68px)/1.08 Georgia,serif;letter-spacing:-2.5px;margin:0}
+.intro {font-size:18px;color:#49615a;margin:13px 0 32px}
+.desk {display:grid;grid-template-columns:1.04fr 1fr;gap:16px;align-items:stretch}
+.panel {border:1px solid #cdd7cf;border-radius:15px;background:white;padding:26px}
+h2 {font-size:16px;letter-spacing:-.3px;margin:0 0 15px}
+textarea {display:block;width:100%;resize:vertical;padding:15px;border:1px solid #9cad9f;background:#fcfdfa;color:#243b31;font:inherit;border-radius:8px;min-height:120px}
+button,.import {cursor:pointer;font:inherit;font-size:14px;line-height:1.4;border-radius:7px}
+button:focus-visible,a:focus-visible,textarea:focus-visible,.import:focus-within {outline:3px solid #ce8100;outline-offset:3px}
+.primary,.import {border:1px solid #165d4b;padding:10px 16px}
+.primary {background:#155948;color:white;font-size:15px;font-weight:600}
+.primary span {padding-left:14px}
+.actions {margin:13px 0 24px}
+.samples,.controls {display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.samples span {margin-right:2px}
+.samples button {border:1px solid #d3dad4;background:white;color:#335747;padding:5px 10px}
+button:hover,.import:hover {filter:brightness(.94)}
+.decision {background:#e9f2e9}
+.decision h2 {color:#33614b}
+.verdict {font:normal 36px/1.15 Georgia,serif;letter-spacing:-1px;margin:8px 0}
+#reason {margin:8px 0;color:#41584c}
+#evidence article {border-top:1px solid #bdcfbe;margin-top:15px;padding-top:11px}
+#evidence small {display:block;color:#3c5d47;font-weight:600}
+#evidence p {margin:4px 0 0}
+.history {margin-top:16px;display:grid;grid-template-columns:1fr auto;align-items:center;gap:10px}
+.history h2,.history p {margin:0}
+.note,#error {grid-column:1/-1}
+.controls {gap:18px}
+a {color:#145e49;font-size:14px}
+.import {position:relative;overflow:hidden;background:#fff;color:#155948;font-weight:600;font-size:14px}
+.import input {position:absolute;inset:0;opacity:0;width:100%;cursor:pointer}
+#error {color:#8e281b}
+p,small {overflow-wrap:anywhere}
+@media(max-width:740px){header{height:60px}main{padding:32px 16px}.desk,.history{grid-template-columns:1fr}.panel{padding:20px}.controls{margin:4px 0}.intro{font-size:16px}}
